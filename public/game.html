@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spelomgång</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 id="gameTitle">Spelomgång</h1>
+    <div id="scoreboard"></div>
+    <button id="addRoundBtn">Ny runda</button>
+    <div id="roundFormContainer" class="round-form hidden"></div>
+    <button id="endGameBtn" class="hidden">Avsluta spel</button>
+    <div id="statsSection" class="hidden">
+      <h2>Statistik</h2>
+      <table id="statsTable" class="stats-table"></table>
+    </div>
+    <!-- History is moved to bottom as a scrollable section -->
+    <div id="historySection" class="history"></div>
+  </div>
+  <script src="/game.js"></script>
+</body>
+</html>
